@@ -1,0 +1,143 @@
+{
+  "metadata": {
+    "source": "NOAA CPC Oceanic Niño Index (ONI - Niño 3.4 region 5N-5S, 120W-170W) demo series",
+    "currentPhase": "El Niño",
+    "currentNino34C": 1.18,
+    "currentOutlookText": "about 72% chance of moderate-to-strong El Niño persisting through JJAS monsoon onset, medium confidence",
+    "laNinaTransitionText": "about 35% chance of neutral transition by post-monsoon OND, low confidence"
+  },
+  "years": [
+    {
+      "year": 2015,
+      "season": "JJAS 2015",
+      "nino34AnomalyC": 1.85,
+      "phase": "El Niño",
+      "strength": "Strong",
+      "indiaMonsoonDeparturePct": -14,
+      "probabilityText": "historical benchmark (observed strong El Niño, high confidence)",
+      "confidence": "high confidence"
+    },
+    {
+      "year": 2016,
+      "season": "JJAS 2016",
+      "nino34AnomalyC": -0.35,
+      "phase": "Neutral",
+      "strength": "Neutral",
+      "indiaMonsoonDeparturePct": -3,
+      "probabilityText": "historical neutral-to-weak-cool year, high confidence",
+      "confidence": "high confidence"
+    },
+    {
+      "year": 2017,
+      "season": "JJAS 2017",
+      "nino34AnomalyC": 0.12,
+      "phase": "Neutral",
+      "strength": "Neutral",
+      "indiaMonsoonDeparturePct": -5,
+      "probabilityText": "historical neutral ENSO year, high confidence",
+      "confidence": "high confidence"
+    },
+    {
+      "year": 2018,
+      "season": "JJAS 2018",
+      "nino34AnomalyC": 0.54,
+      "phase": "El Niño",
+      "strength": "Weak",
+      "indiaMonsoonDeparturePct": -9,
+      "probabilityText": "historical weak El Niño onset, high confidence",
+      "confidence": "high confidence"
+    },
+    {
+      "year": 2019,
+      "season": "JJAS 2019",
+      "nino34AnomalyC": 0.32,
+      "phase": "Neutral",
+      "strength": "Neutral",
+      "indiaMonsoonDeparturePct": 10,
+      "probabilityText": "historical neutral ENSO with positive IOD boost, high confidence",
+      "confidence": "high confidence"
+    },
+    {
+      "year": 2020,
+      "season": "JJAS 2020",
+      "nino34AnomalyC": -0.62,
+      "phase": "La Niña",
+      "strength": "Moderate",
+      "indiaMonsoonDeparturePct": 9,
+      "probabilityText": "historical La Niña developing phase, high confidence",
+      "confidence": "high confidence"
+    },
+    {
+      "year": 2021,
+      "season": "JJAS 2021",
+      "nino34AnomalyC": -0.58,
+      "phase": "La Niña",
+      "strength": "Moderate",
+      "indiaMonsoonDeparturePct": -1,
+      "probabilityText": "historical double-dip La Niña year, high confidence",
+      "confidence": "high confidence"
+    },
+    {
+      "year": 2022,
+      "season": "JJAS 2022",
+      "nino34AnomalyC": -0.92,
+      "phase": "La Niña",
+      "strength": "Moderate",
+      "indiaMonsoonDeparturePct": 6,
+      "probabilityText": "historical triple-dip La Niña year, high confidence",
+      "confidence": "high confidence"
+    },
+    {
+      "year": 2023,
+      "season": "JJAS 2023",
+      "nino34AnomalyC": 1.32,
+      "phase": "El Niño",
+      "strength": "Strong",
+      "indiaMonsoonDeparturePct": -6,
+      "probabilityText": "historical El Niño (partially buffered by positive IOD), high confidence",
+      "confidence": "high confidence"
+    },
+    {
+      "year": 2024,
+      "season": "JJAS 2024",
+      "nino34AnomalyC": 0.08,
+      "phase": "Neutral",
+      "strength": "Neutral",
+      "indiaMonsoonDeparturePct": 8,
+      "probabilityText": "historical neutral transition year, high confidence",
+      "confidence": "high confidence"
+    },
+    {
+      "year": 2025,
+      "season": "JJAS 2025",
+      "nino34AnomalyC": -0.56,
+      "phase": "La Niña",
+      "strength": "Weak",
+      "indiaMonsoonDeparturePct": 4,
+      "probabilityText": "historical weak La Niña phase, high confidence",
+      "confidence": "high confidence"
+    },
+    {
+      "year": 2026,
+      "season": "JJAS 2026 (Fcst)",
+      "nino34AnomalyC": 1.18,
+      "phase": "El Niño",
+      "strength": "Moderate",
+      "indiaMonsoonDeparturePct": -11,
+      "probabilityText": "about 72% chance of El Niño & below-normal rain, medium confidence",
+      "confidence": "medium confidence"
+    }
+  ],
+  "monthlySeries": [
+    { "period": "Jan 25", "oniC": -0.64, "thresholdElNino": 0.5, "thresholdLaNina": -0.5, "phase": "La Niña", "probabilityText": "observed, high confidence" },
+    { "period": "Apr 25", "oniC": -0.31, "thresholdElNino": 0.5, "thresholdLaNina": -0.5, "phase": "Neutral", "probabilityText": "observed, high confidence" },
+    { "period": "Jul 25", "oniC": -0.52, "thresholdElNino": 0.5, "thresholdLaNina": -0.5, "phase": "La Niña", "probabilityText": "observed, high confidence" },
+    { "period": "Oct 25", "oniC": -0.18, "thresholdElNino": 0.5, "thresholdLaNina": -0.5, "phase": "Neutral", "probabilityText": "observed, high confidence" },
+    { "period": "Jan 26", "oniC": 0.44, "thresholdElNino": 0.5, "thresholdLaNina": -0.5, "phase": "Neutral", "probabilityText": "observed, high confidence" },
+    { "period": "Apr 26", "oniC": 0.78, "thresholdElNino": 0.5, "thresholdLaNina": -0.5, "phase": "El Niño", "probabilityText": "about 82% chance El Niño onset, high confidence" },
+    { "period": "Jul 26", "oniC": 1.18, "thresholdElNino": 0.5, "thresholdLaNina": -0.5, "phase": "El Niño", "isForecast": true, "probabilityText": "about 72% chance moderate El Niño, medium confidence" },
+    { "period": "Oct 26", "oniC": 1.35, "thresholdElNino": 0.5, "thresholdLaNina": -0.5, "phase": "El Niño", "isForecast": true, "probabilityText": "about 68% chance peaking El Niño, medium confidence" },
+    { "period": "Jan 27", "oniC": 0.88, "thresholdElNino": 0.5, "thresholdLaNina": -0.5, "phase": "El Niño", "isForecast": true, "probabilityText": "about 58% chance weakening El Niño, low confidence" },
+    { "period": "Apr 27", "oniC": 0.25, "thresholdElNino": 0.5, "thresholdLaNina": -0.5, "phase": "Neutral", "isForecast": true, "probabilityText": "about 52% chance neutral return, low confidence" }
+  ]
+}

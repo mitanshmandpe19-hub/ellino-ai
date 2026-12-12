@@ -1,0 +1,32 @@
+# Environment files (keep .env.example, never commit secrets)
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Node & build artifacts
+node_modules/
+dist/
+
+# Python virtual environments & bytecode
+venv/
+.venv/
+env/
+backend/venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+
+# Local reference clones (skinview3d, project-god)
+reference/
+
+# Audio caches & logs
+*.mp3
+*.wav
+*.ogg
+*.log
+logs/
+audio_cache/
+.tts_cache/

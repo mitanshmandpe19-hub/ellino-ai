@@ -1,0 +1,301 @@
+{
+  "leadTimePlanner": [
+    {
+      "month": "May",
+      "seasonStage": "Pre-Monsoon Land Prep",
+      "rainOutlookProb": "about 65% chance of below-normal pre-monsoon showers, medium confidence",
+      "tempOutlookProb": "about 78% chance of heatwave peaks (43-45°C in Nagpur), high confidence",
+      "cropFocus": "Summer ploughing & Santra orchard basin mulching",
+      "sowingAction": "Do NOT dry-sow cotton before monsoon onset; procure short-duration seeds (Soybean JS-9305, Tur BSMR-736).",
+      "irrigationAction": "Give 1 life-saving drip cycle to Ambia-bahar Nagpur Mandarin; desilt farm ponds.",
+      "riskTag": "High",
+      "waterNeedMm": 165,
+      "expectedRainMm": 14
+    },
+    {
+      "month": "June",
+      "seasonStage": "Monsoon Onset & Sowing Window",
+      "rainOutlookProb": "about 70% chance of 7-10 day delayed onset (June 18-24), medium confidence",
+      "tempOutlookProb": "about 72% chance of +1.5°C warmer June, medium confidence",
+      "cropFocus": "Contingency Kharif sowing",
+      "sowingAction": "Wait for 75mm cumulative rain; sow Soybean + Tur (4:2) on Broad-Bed Furrow (BBF).",
+      "irrigationAction": "Reserve borewell water solely for nursery/orchard survival; avoid flood irrigation.",
+      "riskTag": "High",
+      "waterNeedMm": 145,
+      "expectedRainMm": 115
+    },
+    {
+      "month": "July",
+      "seasonStage": "Vegetative & Dry-Break Watch",
+      "rainOutlookProb": "about 68% chance of 10-14 day mid-July dry spell, medium confidence",
+      "tempOutlookProb": "about 66% chance of +1.2°C warmer dry-spell afternoons, medium confidence",
+      "cropFocus": "Cotton / Soybean / Tur establishment",
+      "sowingAction": "Complete gap-filling by July 10; if onset fails till July 15, switch cotton to Bajra or Moong.",
+      "irrigationAction": "Open conservation dead furrows every 4-6 rows to trap rain; apply 2% KNO3 spray if dry break exceeds 10 days.",
+      "riskTag": "High",
+      "waterNeedMm": 155,
+      "expectedRainMm": 235
+    },
+    {
+      "month": "August",
+      "seasonStage": "Peak Monsoon & Pod/Square Initiation",
+      "rainOutlookProb": "about 62% chance of near-to-slightly-below rain (-12%), medium confidence",
+      "tempOutlookProb": "about 60% chance of normal-to-warm days, medium confidence",
+      "cropFocus": "Soybean flowering & Cotton squaring",
+      "sowingAction": "Inter-cultivation (hoeing) to break soil crust and create dust mulch.",
+      "irrigationAction": "Harvest excess August bursts in farm pond; keep 1 supplemental sprinkler cycle ready.",
+      "riskTag": "Moderate",
+      "waterNeedMm": 140,
+      "expectedRainMm": 240
+    },
+    {
+      "month": "September",
+      "seasonStage": "Pod Filling & Early Withdrawal Watch",
+      "rainOutlookProb": "about 67% chance of early monsoon withdrawal / rain deficit, medium confidence",
+      "tempOutlookProb": "about 68% chance of warmer late-September, medium confidence",
+      "cropFocus": "Soybean pod-fill, Cotton boll setting, Tur branching",
+      "sowingAction": "Prepare zero-till seedbed for early Rabi Gram (Chickpea) immediately after short-duration Soybean.",
+      "irrigationAction": "CRITICAL: Give 1 protective irrigation from farm pond/Pench canal during Soybean R5 pod-fill.",
+      "riskTag": "High",
+      "waterNeedMm": 135,
+      "expectedRainMm": 120
+    },
+    {
+      "month": "October",
+      "seasonStage": "Kharif Harvest & Rabi Moisture Capture",
+      "rainOutlookProb": "about 64% chance of dry post-monsoon, medium confidence",
+      "tempOutlookProb": "about 66% chance of +1.1°C warm October, medium confidence",
+      "cropFocus": "Soybean harvest, Tur flowering, Chickpea (Chana) sowing",
+      "sowingAction": "Harvest JS-9305 Soybean in first fortnight; sow Vijay/Jaki-9218 Gram on residual moisture.",
+      "irrigationAction": "Use drip on Tur during flowering; preserve Totladoh canal allocation for Rabi pulses.",
+      "riskTag": "Moderate",
+      "waterNeedMm": 115,
+      "expectedRainMm": 38
+    },
+    {
+      "month": "November",
+      "seasonStage": "Rabi Establishment",
+      "rainOutlookProb": "about 70% chance of dry clear weather, medium confidence",
+      "tempOutlookProb": "about 62% chance of mild winter nights, medium confidence",
+      "cropFocus": "Chickpea (Gram), Rabi Jowar, Wheat (only where canal assured)",
+      "sowingAction": "Prefer low-water Chickpea & Linseed over irrigated Wheat if well depth > 12m.",
+      "irrigationAction": "Schedule 1 pre-flowering irrigation for Gram at 35 DAS using sprinkler.",
+      "riskTag": "Moderate",
+      "waterNeedMm": 95,
+      "expectedRainMm": 12
+    },
+    {
+      "month": "December",
+      "seasonStage": "Rabi Pod Development",
+      "rainOutlookProb": "about 72% chance of dry conditions, medium confidence",
+      "tempOutlookProb": "about 58% chance of slightly warmer winter, low confidence",
+      "cropFocus": "Tur maturity, Chickpea podding, Santra fruit quality",
+      "sowingAction": "Harvest Tur (long-duration) and monitor Chickpea wilt.",
+      "irrigationAction": "Second light sprinkler irrigation for Gram at pod development; regulate Santra Mrig-bahar water.",
+      "riskTag": "Low",
+      "waterNeedMm": 85,
+      "expectedRainMm": 6
+    }
+  ],
+  "cropSwitchSimulator": [
+    {
+      "id": "cotton-to-tur-soybean",
+      "currentCrop": "Rainfed Long-Duration Bt Cotton",
+      "recommendedCrop": "Short-Duration Soybean (JS-9305) + Tur Intercrop",
+      "variety": "JS-9305 (95 days) + BSMR-736 Tur",
+      "waterSavedPct": 34,
+      "survivalProbElNino": 82,
+      "survivalProbText": "about 82% chance of stable yield survival, medium confidence",
+      "currentSurvivalProbElNino": 54,
+      "currentSurvivalText": "about 54% chance of avoiding severe boll-shedding loss, medium confidence",
+      "expectedNetIncomeInrPerAcre": [28500, 36000],
+      "currentNetIncomeInrPerAcre": [14000, 26500],
+      "sowingWindow": "June 20 - July 5 (after 75mm rain)",
+      "keyPractice": "Broad-Bed Furrow (BBF) 4:2 strip layout protects against both July dry spells and August bursts.",
+      "confidence": "medium confidence"
+    },
+    {
+      "id": "paddy-to-drought-rice-or-maize",
+      "currentCrop": "Water-Intensive Transplanted Paddy (140+ days)",
+      "recommendedCrop": "Direct-Seeded Drought-Tolerant Paddy / Kharif Maize",
+      "variety": "Sahbhagi Dhan (110 days) or Maize HQPM-1",
+      "waterSavedPct": 42,
+      "survivalProbElNino": 79,
+      "survivalProbText": "about 79% chance of successful grain fill, medium confidence",
+      "currentSurvivalProbElNino": 46,
+      "currentSurvivalText": "about 46% chance of surviving mid-season dry break without canal water, medium confidence",
+      "expectedNetIncomeInrPerAcre": [24000, 31500],
+      "currentNetIncomeInrPerAcre": [11500, 23000],
+      "sowingWindow": "June 18 - July 8",
+      "keyPractice": "Direct seeding eliminates puddling water loss (300mm saved) and finishes before late-Sept withdrawal.",
+      "confidence": "medium confidence"
+    },
+    {
+      "id": "soybean-mono-to-jowar-tur",
+      "currentCrop": "Monocrop Late Soybean on Shallow Soil",
+      "recommendedCrop": "Hybrid Jowar (Sorghum) + Tur Strip",
+      "variety": "CSH-16 Jowar + PKV Tara Tur",
+      "waterSavedPct": 48,
+      "survivalProbElNino": 86,
+      "survivalProbText": "about 86% chance of resilient grain + fodder harvest, high confidence",
+      "currentSurvivalProbElNino": 49,
+      "currentSurvivalText": "about 49% chance of avoiding September pod-fill drought loss, medium confidence",
+      "expectedNetIncomeInrPerAcre": [22000, 28500],
+      "currentNetIncomeInrPerAcre": [10000, 21000],
+      "sowingWindow": "June 22 - July 12",
+      "keyPractice": "Dual grain + livestock fodder security even if July-August dry breaks exceed 14 days.",
+      "confidence": "high confidence"
+    },
+    {
+      "id": "wheat-to-gram",
+      "currentCrop": "Rabi Irrigated Wheat (5-6 irrigations)",
+      "recommendedCrop": "Drought-Hardy Chickpea / Gram (Chana)",
+      "variety": "Jaki-9218 / Vijay (1-2 irrigations)",
+      "waterSavedPct": 58,
+      "survivalProbElNino": 84,
+      "survivalProbText": "about 84% chance of profitable Rabi harvest on low dam storage, high confidence",
+      "currentSurvivalProbElNino": 48,
+      "currentSurvivalText": "about 48% chance of full grain weight if Pench canal closes early, medium confidence",
+      "expectedNetIncomeInrPerAcre": [25000, 33000],
+      "currentNetIncomeInrPerAcre": [13500, 24000],
+      "sowingWindow": "October 15 - November 10",
+      "keyPractice": "Thrives on residual soil moisture plus 1 critical sprinkler irrigation at 35 DAS.",
+      "confidence": "high confidence"
+    }
+  ],
+  "governmentAdvisories": [
+    {
+      "id": "IMD-ENSO-01",
+      "agency": "IMD",
+      "title": "Seasonal Southwest Monsoon & Heat Stress Outlook (Central India / Vidarbha)",
+      "issuedDate": "May 2026 Bulletin",
+      "alertLevel": "Alert",
+      "probabilityStatement": "about 70% chance of below-normal seasonal rainfall (-15% to -18%) across Vidarbha-Marathwada with +1.5°C warmer pre-monsoon days, medium confidence",
+      "confidence": "medium confidence",
+      "actions": [
+        "Monitor district-level 5-day Meghdoot agromet updates before sowing.",
+        "Avoid field work between 12:00 PM and 3:30 PM during May-June yellow/orange heat alerts."
+      ]
+    },
+    {
+      "id": "ICAR-CRIDA-02",
+      "agency": "ICAR",
+      "title": "ICAR-CRIDA District Agriculture Contingency Plan: Delayed Monsoon & Dry Spells",
+      "issuedDate": "Kharif Preparedness Note",
+      "alertLevel": "Advisory",
+      "probabilityStatement": "about 68% chance of 10-14 day dry breaks in July-August reducing shallow-soil cotton yields unless moisture conservation is used, medium confidence",
+      "confidence": "medium confidence",
+      "actions": [
+        "Adopt Broad-Bed Furrow (BBF) planter for Soybean and ridge-furrow for Cotton.",
+        "Keep 15-20% contingency seed reserve of short-duration pulses (Moong/Urad) and Pearl Millet."
+      ]
+    },
+    {
+      "id": "KVK-NGP-03",
+      "agency": "KVK Nagpur",
+      "title": "KVK Nagpur & CICR Field Advisory: Nagpur Mandarin, Cotton & Totladoh Canal Watch",
+      "issuedDate": "Weekly Block Advisory",
+      "alertLevel": "Watch",
+      "probabilityStatement": "about 65% chance of tighter Pench/Totladoh canal rotation (~44% storage) impacting irrigated citrus & Rabi wheat, medium confidence",
+      "confidence": "medium confidence",
+      "actions": [
+        "Wait for 75mm cumulative rainfall in Nagpur district before Kharif sowing (do not dry-sow).",
+        "Apply organic straw mulch (5-7 cm) in Nagpur Santra orchards and shift to drip scheduling.",
+        "Switch 30% of marginal rainfed Cotton plots to JS-9305 Soybean + BSMR-736 Tur intercrop."
+      ]
+    }
+  ],
+  "expertRoom": {
+    "humanApprovedSummary": {
+      "approvedBy": "Dr. S. Kulkarni & Dr. R. Deshmukh",
+      "designation": "Lead Agrometeorologist (IMD Pune) & Senior Agronomist (KVK Nagpur)",
+      "approvedAt": "Approved 2026-06-02 10:30 IST",
+      "status": "Human-Approved",
+      "consensusHeadline": "Moderate-to-strong El Niño raises Vidarbha/Nagpur Kharif dry-spell risk; advise delayed-sowing discipline & 30% drought-tolerant crop shift.",
+      "probabilityStatement": "about 70% chance of below-normal rain in Nagpur & central Maharashtra with 68% chance of July dry breaks, medium confidence (downgraded from high due to mild neutral Indian Ocean Dipole spread).",
+      "keyAdjustments": [
+        "Model ensemble shows CFSv2 drier (-20%) while ECMWF shows (-12%); calibrated farmer outlook to -17% with medium confidence.",
+        "Totladoh reservoir at 44% requires early Rabi Gram advisory rather than promoting water-heavy wheat.",
+        "Mandatory rule for farmer UI: show probability + confidence label on all cards—never deterministic drought claims."
+      ]
+    },
+    "messages": [
+      {
+        "id": "m1",
+        "author": "Dr. A. Nair",
+        "role": "ENSO Climatologist",
+        "institution": "IMD Climate Research",
+        "timestamp": "09:15 IST",
+        "tag": "NOAA Niño 3.4 & IOD",
+        "message": "Niño 3.4 has crossed +1.18°C and sub-surface Kelvin waves support +1.3°C peak by OND. However, Indian Ocean Dipole (IOD) is currently near +0.25°C, which slightly cushions extreme failure. Recommend keeping seasonal deficit estimate at ~70% probability of below-normal rain, medium confidence.",
+        "confidenceAssess": "medium confidence"
+      },
+      {
+        "id": "m2",
+        "author": "Dr. R. Deshmukh",
+        "role": "Field Agronomist",
+        "institution": "KVK Nagpur / CICR",
+        "timestamp": "09:42 IST",
+        "tag": "Nagpur Soil & Sowing",
+        "message": "Vertisol (deep black cotton soil) in Kalmeshwar, Saoner, and Hingna blocks holds moisture well once charged, but premature dry sowing in early June leads to costly re-sowing. Farmers must wait for 75mm cumulative rain and move shallow upland cotton into JS-9305 Soybean + Tur 4:2 strips.",
+        "confidenceAssess": "high confidence on 75mm trigger"
+      },
+      {
+        "id": "m3",
+        "author": "Eng. P. Joshi",
+        "role": "Basin Hydrologist",
+        "institution": "WALMI / Irrigation Dept",
+        "timestamp": "10:08 IST",
+        "tag": "Totladoh & Pench Storage",
+        "message": "Live storage in Totladoh and Kamptee Khairi stands near 44% vs 56% decadal normal for this week. Even with 80% monsoon inflow, Rabi canal allocations should prioritize Nagpur Mandarin orchards and Chickpea over summer paddy or wheat.",
+        "confidenceAssess": "medium confidence"
+      }
+    ]
+  },
+  "farmerSummaryMultilingual": {
+    "en": {
+      "headline": "Combined Farmer Outlook for Nagpur, Maharashtra",
+      "body": "El Niño is active (Niño 3.4 at +1.18°C). For Nagpur, there is about a 70% chance of below-normal monsoon rain (-17%, medium confidence) and about a 76% chance of hotter May–June days (medium confidence). Do NOT dry-sow early: wait for 75mm cumulative rain. Shift 30% of rainfed Cotton to short-duration Soybean (JS-9305) + Tur (BSMR-736) on Broad-Bed Furrows, mulch Santra orchards, and plan Chickpea instead of Wheat for Rabi.",
+      "audioText": "Namaste Kisan Mitra! Here is your El Nino Guard summary for Nagpur, Maharashtra. NOAA data shows active El Nino conditions. For Nagpur, there is about a 70 percent chance of below-normal monsoon rain with medium confidence, and about a 76 percent chance of hotter May to June days. Please wait for 75 millimeters of cumulative rain before sowing. Use Broad-Bed Furrow planting, shift 30 percent of rainfed cotton to short-duration Soybean JS-9305 with Tur intercrop, and mulch your Nagpur Mandarin orchards to save soil moisture."
+    },
+    "hi": {
+      "headline": "नागपुर, महाराष्ट्र के लिए संयुक्त किसान सारांश",
+      "body": "अल नीनो सक्रिय है (निनो 3.4: +1.18°C)। नागपुर जिले में सामान्य से कम मानसूनी बारिश की लगभग 70% संभावना (मध्यम विश्वास / medium confidence) और मई-जून में अधिक गर्मी की लगभग 76% संभावना है। सूखी बुवाई बिल्कुल न करें—कम से कम 75 मिमी बारिश होने के बाद ही बुवाई शुरू करें। वर्षा-आधारित कपास के 30% हिस्से में कम अवधि की सोयाबीन (JS-9305) और अरहर/तूर (BSMR-736) की अंतरफसल BBF (चौड़ी क्यारी-नाली) पद्धति से लगाएं, संतरा बागों में मल्चिंग करें और रबी में गेहूं की जगह चना चुनें।",
+      "audioText": "नमस्ते किसान मित्र! नागपुर, महाराष्ट्र के लिए अल नीनो गार्ड का सारांश सुनिए। प्रशांत महासागर में अल नीनो सक्रिय है। नागपुर में सामान्य से कम बारिश की लगभग 70 प्रतिशत संभावना है, मध्यम विश्वास के साथ, और मई-जून में तेज गर्मी की लगभग 76 प्रतिशत संभावना है। कृपया सूखी बुवाई न करें, 75 मिलीमीटर बारिश के बाद ही बुवाई करें। कपास के कुछ हिस्से में कम अवधि की सोयाबीन जेएस-9305 और तूर लगाएं, और संतरा बागों में मल्चिंग से नमी बचाएं।"
+    },
+    "mr": {
+      "headline": "नागपूर, महाराष्ट्रासाठी एकत्रित शेतकरी सारांश",
+      "body": "एल निनो सक्रिय आहे (निनो 3.4: +1.18°C). नागपूर जिल्ह्यात सरासरीपेक्षा कमी पावसाची सुमारे 70% शक्यता (मध्यम विश्वास / medium confidence) आणि मे-जूनमध्ये तीव्र उष्णतेची सुमारे 76% शक्यता आहे. कोरडी पेरणी अजिबात करू नका—किमान 75 मिमी पाऊस झाल्यावरच पेरणी करा. कोरडवाहू कापसाच्या 30% क्षेत्रावर कमी कालावधीचे सोयाबीन (JS-9305) + तूर (BSMR-736) आंतरपीक BBF सरी-वरंबा पद्धतीने घ्या, नागपूर संत्रा बागांमध्ये आच्छादन (मल्चिंग) करा आणि रब्बीत गव्हाऐवजी हरभरा निवडा.",
+      "audioText": "नमस्कार शेतकरी मित्रांनो! नागपूर, महाराष्ट्रासाठी एल निनो गार्ड सारांश ऐका. एल निनो सक्रिय असल्यामुळे नागपूरमध्ये सरासरीपेक्षा कमी पावसाची सुमारे 70 टक्के शक्यता आहे, मध्यम विश्वासासह, आणि मे-जूनमध्ये उष्णतेची सुमारे 76 टक्के शक्यता आहे. कृपया कोरडी पेरणी करू नका; 75 मिलीमीटर पाऊस पडल्यानंतरच पेरणी करा. कापसाच्या 30 टक्के क्षेत्रावर सोयाबीन जेएस-9305 आणि तूर आंतरपीक घ्या, आणि संत्रा बागेत मल्चिंग करून ओलावा टिकवा."
+    }
+  },
+  "jarvisFallbacks": {
+    "en": {
+      "greeting": "Namaste Farmer! I am Jarvis, your El Niño Guard AI companion. Where is your farm located? Right now I am showing Nagpur, Maharashtra—click any district or ask me anything!",
+      "map": "On the India and Maharashtra map, Nagpur shows about 70% chance of below-normal rain with medium confidence, 32% topsoil moisture, and 44% Totladoh reservoir storage. Try switching the 6 map layers to compare rainfall, groundwater, and heat risk.",
+      "ranking": "In the state impact ranking, Rajasthan, Maharashtra, Karnataka, and Haryana face the steepest rainfall and heat departure versus their own normal—with about 70 to 74% chance of below-normal monsoon rain, medium confidence.",
+      "planner": "In the Lead-Time Planner for Nagpur, May and June carry high heat risk. Wait for 75mm cumulative rain in late June, open conservation furrows in July to survive dry breaks, and reserve one September pond irrigation for soybean pod-fill.",
+      "simulator": "In the Crop Switch Simulator, shifting rainfed Cotton to Soybean JS-9305 plus Tur BSMR-736 saves about 34% water and lifts yield survival probability from about 54% to 82% with medium confidence.",
+      "advisory": "IMD, ICAR-CRIDA, and KVK Nagpur advise against dry sowing before 75mm rain, recommend Broad-Bed Furrow planting, and suggest mulching Nagpur Mandarin orchards due to 44% Pench reservoir storage.",
+      "summary": "Here is your combined Nagpur summary: about 70% chance of below-normal rain, medium confidence. Wait for 75mm rain, plant Soybean JS-9305 plus Tur, and conserve water for Rabi Chickpea."
+    },
+    "hi": {
+      "greeting": "नमस्ते किसान भाई! मैं जार्विस हूँ, आपका अल नीनो गार्ड एआई साथी। आपका खेत किस जिले में है? अभी मैं नागपुर, महाराष्ट्र दिखा रहा हूँ—आप कोई भी जिला चुन सकते हैं या मुझसे सवाल पूछ सकते हैं!",
+      "map": "नक्शे पर नागपुर में सामान्य से कम बारिश की लगभग 70% संभावना (मध्यम विश्वास), मिट्टी की नमी 32% और तोतलाडोह बांध में 44% जल भंडारण दिख रहा है। आप ऊपर के 6 बटन से बारिश, भूजल और गर्मी की परतें बदल सकते हैं।",
+      "ranking": "राज्य रैंकिंग में राजस्थान, महाराष्ट्र, कर्नाटक और हरियाणा में अपने सामान्य स्तर से सबसे अधिक बारिश की कमी और गर्मी का असर दिख रहा है—लगभग 70 से 74% संभावना, मध्यम विश्वास के साथ।",
+      "planner": "नागपुर की माह-वार योजना में मई-जून में तेज गर्मी रहेगी। जून के अंत में 75 मिमी बारिश के बाद ही बुवाई करें, जुलाई में सूखे से बचने के लिए संरक्षण नाली बनाएं और सितंबर में फली भरते समय एक सिंचाई बचाकर रखें।",
+      "simulator": "फसल बदलाव सिम्युलेटर के अनुसार, कपास से सोयाबीन JS-9305 और तूर BSMR-736 में बदलने पर लगभग 34% पानी बचता है और फसल बचने की संभावना 54% से बढ़कर लगभग 82% (मध्यम विश्वास) हो जाती है।",
+      "advisory": "IMD, ICAR और KVK नागपुर की सलाह है कि 75 मिमी बारिश से पहले सूखी बुवाई न करें, BBF पद्धति अपनाएं और संतरा बागों में मल्चिंग करें।",
+      "summary": "नागपुर का मुख्य सारांश: सामान्य से कम बारिश की लगभग 70% संभावना (मध्यम विश्वास)। 75 मिमी बारिश का इंतजार करें, सोयाबीन और तूर की अंतरफसल लगाएं और रबी में चना बोएं।"
+    },
+    "mr": {
+      "greeting": "नमस्कार शेतकरी दादा! मी जार्विस, तुमचा एल निनो गार्ड एआय सहाय्यक. तुमची शेती कोणत्या जिल्ह्यात आहे? सध्या मी नागपूर, महाराष्ट्र दाखवत आहे—तुम्ही कोणताही जिल्हा निवडू शकता किंवा मला प्रश्न विचारू शकता!",
+      "map": "नकाशावर नागपूरमध्ये सरासरीपेक्षा कमी पावसाची सुमारे 70% शक्यता (मध्यम विश्वास), जमिनीतील ओलावा 32% आणि तोतलाडोह धरणात 44% पाणीसाठा दिसत आहे. वरील 6 बटणांवरून तुम्ही पाऊस, भूजल आणि उष्णतेचे थर पाहू शकता.",
+      "ranking": "राज्यांच्या क्रमवारीत राजस्थान, महाराष्ट्र, कर्नाटक आणि हरियाणावर त्यांच्या नेहमीच्या सरासरीच्या तुलनेत पावसाची तूट आणि उष्णतेचा सर्वाधिक प्रभाव दिसतो—सुमारे 70 ते 74% शक्यता, मध्यम विश्वासासह.",
+      "planner": "नागपूरच्या महिनावार नियोजनानुसार मे-जूनमध्ये तीव्र उष्णता राहील. जूनअखेरीस 75 मिमी पाऊस झाल्यावरच पेरणी करा, जुलैच्या खंडापासून वाचण्यासाठी सरी-वरंबा पद्धत वापरा आणि सप्टेंबरमध्ये शेंगा भरताना एक संरक्षित पाणी द्या.",
+      "simulator": "पीक बदल सिम्युलेटरनुसार, कोरडवाहू कापसाऐवजी सोयाबीन JS-9305 आणि तूर BSMR-736 घेतल्यास सुमारे 34% पाणी वाचते आणि पीक टिकण्याची शक्यता 54% वरून सुमारे 82% (मध्यम विश्वास) पर्यंत वाढते.",
+      "advisory": "IMD, ICAR आणि KVK नागपूर यांचा सल्ला आहे की 75 मिमी पावसापूर्वी कोरडी पेरणी टाळा, BBF सरी-वरंबा तंत्र वापरा आणि संत्रा बागेत मल्चिंग करा.",
+      "summary": "नागपूरसाठी एकत्रित सारांश: सरासरीपेक्षा कमी पावसाची सुमारे 70% शक्यता (मध्यम विश्वास). 75 मिमी पावसाची वाट पहा, सोयाबीन व तूर आंतरपीक घ्या आणि रब्बीत हरभरा पेरा."
+    }
+  }
+}
